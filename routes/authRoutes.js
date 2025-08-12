@@ -1,0 +1,16 @@
+const express = require('express');
+const passport = require('passport');
+const { googleAuth, googleCallback } = require('../controllers/authController');
+
+const router = express.Router();
+
+router.get('/google', googleAuth);
+router.get('/google/callback', googleCallback);
+
+router.get('/logout', (req, res) => {
+  req.logout(() => {
+    res.redirect('/login');
+  });
+});
+
+module.exports = router;
