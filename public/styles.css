@@ -1,0 +1,15 @@
+table {
+  border-collapse: collapse;
+  width: 50%;
+}
+table, th, td {
+  border: 1px solid black;
+}
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+.pagination a, .pagination span {
+  margin: 0 5px;
+  text-decoration: none;
+}
